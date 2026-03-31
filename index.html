@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lending Point</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Lending Point</h1>
+<nav>
+<a href="#hero">Home</a>
+<a href="#apply">Apply Now</a>
+<a href="#contact">Contact Us</a>
+</nav>
+</header>
+
+<section id="hero" class="hero">
+<h2>Trusted Loans in the United States Since 2000</h2>
+<p>Fast, secure, and flexible loan solutions tailored for you</p>
+<div class="cta">
+<button onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+</div>
+</section>
+
+<section class="features">
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1581091215361-07b06f963212?auto=format&fit=crop&w=400&q=80" alt="Fast Approval">
+<h3>Fast Approvals</h3>
+<p>Get your loan approved quickly without long waits.</p>
+</div>
+
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f01a5?auto=format&fit=crop&w=400&q=80" alt="Secure Payments">
+<h3>Secure Transactions</h3>
+<p>All your information and deposits are kept safe and secure.</p>
+</div>
+
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1565372913958-7aa8f9a1b43d?auto=format&fit=crop&w=400&q=80" alt="Flexible Plans">
+<h3>Flexible Plans</h3>
+<p>Choose a loan plan that fits your needs and budget.</p>
+</div>
+</section>
+
+<section id="apply" class="form-container">
+<form action="https://formspree.io/f/mzdkgjwl" method="POST" enctype="multipart/form-data">
+<div class="form-group">
+<input type="text" name="name" id="name" placeholder=" " required>
+<label for="name">Full Name</label>
+</div>
+
+<div class="form-group">
+<input type="email" name="email" id="email" placeholder=" " required>
+<label for="email">Email</label>
+</div>
+
+<div class="form-group">
+<input type="number" name="loanAmount" id="loanAmount" placeholder=" " required>
+<label for="loanAmount">Loan Amount ($)</label>
+<p id="deposit" class="note">Security Deposit: $0</p>
+</div>
+
+<div class="form-group">
+<select name="loanPurpose" id="loanPurpose" required>
+<option value="">--Select Purpose--</option>
+<option value="business">Business</option>
+<option value="personal">Personal</option>
+<option value="education">Education</option>
+<option value="emergency">Emergency</option>
+</select>
+<label for="loanPurpose">Purpose of Loan</label>
+</div>
+
+<div class="form-group">
+<textarea name="questions" id="questions" rows="3" placeholder=" "></textarea>
+<label for="questions">Additional Questions / Notes</label>
+</div>
+
+<div class="form-group">
+<input type="file" id="identification" name="identification" accept=".jpg,.jpeg,.png,.pdf" required>
+<label for="identification">Upload Identification</label>
+</div>
+
+<div class="form-group">
+<input type="file" id="ssn" name="ssn" accept=".jpg,.jpeg,.png,.pdf" required>
+<label for="ssn">Upload Social Security Document</label>
+</div>
+
+<p class="note">Security deposit must be paid to complete application. Payment via PayPal (disabled) or contact support: +1 401-203-7154 / WhatsApp +1 368-222-2615 / Email: 1dschnepp@gmail.com</p>
+
+<button type="submit">Submit Application</button>
+</form>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<p>Phone: +1 401-203-7154 | WhatsApp: +1 368-222-2615</p>
+<p>Email: <a href="mailto:1dschnepp@gmail.com">1dschnepp@gmail.com</a></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
